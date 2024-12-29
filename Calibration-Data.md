@@ -1,12 +1,12 @@
 # Calibration Data
 
-The **InCrowd-VI Dataset** includes detailed calibration data for all visual and inertial sensors used during data collection. This calibration ensures accurate alignment and interpretation of sensor measurements, providing essential information about the intrinsic properties of the sensors and their spatial relationships within the device.
+The InCrowd-VI Dataset includes detailed calibration data for all visual and inertial sensors used during data collection. This calibration ensures accurate alignment and interpretation of sensor measurements, providing essential information about the intrinsic properties of the sensors and their spatial relationships within the device.
 
-Every sensor on the Meta Aria glasses has its own local coordinate system. The 6DoF pose (rotation and translation) of each sensor is represented relative to the "Device frame," which, by default, corresponds to the local frame of the left Mono Scene (SLAM) camera. This consistent frame of reference is critical for ensuring precise localization, mapping, and data fusion in real-world environments.
+Every sensor on the Meta Aria glasses has its own local coordinate system. The 6DoF pose (rotation and translation) of each sensor is represented relative to the "**Device frame**," which, by default, corresponds to the **local frame of the left Mono Scene (SLAM) camera**.
 
-![Sensors and Sensor Directions on Project Aria Devices](https://github.com/<your-repo>/<branch>/images/aria_local_frames.png)
+![Sensors and Sensor Directions on Project Aria Devices](https://github.com/banafshebamdad/InCrowd-VI/blob/main/images/aria_local_frames.png)
 
-*Figure 1: Sensors and their coordinate frames on the Project Aria device.*
+*Sensors and their coordinate frames on the Project Aria device. [Image source](https://facebookresearch.github.io/projectaria_tools/docs/tech_spec/hardware_spec).*
 
 ---
 
