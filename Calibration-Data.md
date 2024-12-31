@@ -1,6 +1,6 @@
 The InCrowd-VI Dataset includes detailed calibration data for all visual and inertial sensors used during data collection. This calibration ensures accurate alignment and interpretation of sensor measurements, providing essential information about the intrinsic properties of the sensors and their spatial relationships within the device.
 
-Every sensor on the Meta Aria glasses has its own local coordinate system. The 6DoF pose (rotation and translation) of each sensor is represented relative to the "**Device frame**," which, by default, corresponds to the **local frame of the left Mono Scene (SLAM) camera**.
+Every sensor on the Meta Aria glasses has its local coordinate system. The 6DoF pose (rotation and translation) of each sensor is represented relative to the "**Device frame**," which, by default, corresponds to the **local frame of the left Mono Scene (SLAM) camera**.
 
 ![Sensors and Sensor Directions on Project Aria Devices](https://github.com/banafshebamdad/InCrowd-VI/blob/main/images/aria_local_frames.png)
 
@@ -8,9 +8,19 @@ Every sensor on the Meta Aria glasses has its own local coordinate system. The 6
 
 ---
 
-## Camera Calibration
-
+## Camera calibration
 The calibration parameters for the cameras include intrinsic properties such as focal length and principal point, as well as extrinsic transformations relative to the device frame.
+
+## Distortion model
+The cameras use the FisheyeRadTanThinPrism model with the following distortion parameters:
+- **6 radial parameters**: `k0, k1, k2, k3, k4, k5`
+- **2 tangential parameters**: `p0, p1`
+- **4 thin-prism parameters**: `s0, s1, s2, s3`
+- **Single focal length**: `fx = fy`
+
+The projection parameter vector is interpreted as follows:
+`params = [fx=fy, cx, cy, k0, k1, k2, k3, k4, k5, p0, p1, s0, s1, s2, s3]`
+
 
 ### Camera-RGB
 - **Label:** `camera-rgb`  
@@ -63,6 +73,4 @@ The IMUs are calibrated to align their measurements with the device frame. This 
   - **Translation:** `[0.00545985, -0.104976, -0.090118]`  
   - **Quaternion (x, y, z, w):** `[-0.7819, -0.0722759, 0.066716, 0.615596]`  
 
----
 
-This calibration data, combined with the spatial relationships depicted in Figure 1, provides a complete understanding of sensor alignment and their roles in the data collection process.
