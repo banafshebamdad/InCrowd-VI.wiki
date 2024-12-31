@@ -11,7 +11,7 @@ Every sensor on the Meta Aria glasses has its local coordinate system. The 6DoF 
 ## Camera calibration
 The calibration parameters for the cameras include intrinsic properties such as focal length and principal point, as well as extrinsic transformations relative to the device frame.
 
-## Distortion model
+### Distortion model
 The cameras use the FisheyeRadTanThinPrism model with the following distortion parameters:
 - **6 radial parameters**: `k0, k1, k2, k3, k4, k5`
 - **2 tangential parameters**: `p0, p1`
