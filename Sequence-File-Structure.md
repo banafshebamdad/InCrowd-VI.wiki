@@ -6,17 +6,17 @@ This page provides detailed descriptions of the files included in each sequence 
 
 | **File Name**               | **Description**                                                                                                                                                                   |
 |-----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `sequence_name.vrs`         | Raw data in `.vrs` format. [Tools](https://github.com/banafshebamdad/InCrowd-VI/tree/main/tools/dataset_generation) in the repository can be used to extract stereo and RGB images as needed.         |
-| `sequence_name.mp4`         | A video file to visualize the recorded sequence.                                               |
-| `imu-left_ns.txt`           | High-frequency IMU data from the left sensor with timestamps in nanoseconds. Contains angular velocity (`w_x`, `w_y`, `w_z`) and linear acceleration (`a_x`, `a_y`, `a_z`).         |
-| `imu-left_sec.txt`          | Same as `imu-left_ns.txt`, but timestamps are in seconds.                                                                                                                         |
-| `imu-right_ns.txt`          | High-frequency IMU data from the right sensor with timestamps in nanoseconds. Contains angular velocity (`w_x`, `w_y`, `w_z`) and linear acceleration (`a_x`, `a_y`, `a_z`).                                                                                                     |
-| `imu-right_sec.txt`         | Same as `imu-right_ns.txt`, but timestamps are in seconds.                                                                                                                        |
+| sequence_name.vrs         | Raw data in `.vrs` format. [Tools](https://github.com/banafshebamdad/InCrowd-VI/tree/main/tools/dataset_generation) in the repository can be used to extract stereo and RGB images as needed.         |
+| sequence_name.mp4         | A video file to visualize the recorded sequence.                                               |
+| imu-left_ns.txt           | High-frequency IMU data from the left sensor with timestamps in nanoseconds. Contains angular velocity (`w_x`, `w_y`, `w_z`) and linear acceleration (`a_x`, `a_y`, `a_z`).         |
+| imu-left_sec.txt          | Same as `imu-left_ns.txt`, but timestamps are in seconds.                                                                                                                         |
+| imu-right_ns.txt          | High-frequency IMU data from the right sensor with timestamps in nanoseconds. Contains angular velocity (`w_x`, `w_y`, `w_z`) and linear acceleration (`a_x`, `a_y`, `a_z`).                                                                                                     |
+| imu-right_sec.txt         | Same as `imu-right_ns.txt`, but timestamps are in seconds.                                                                                                                        |
 | [semidense_points.csv.gz](https://facebookresearch.github.io/projectaria_tools/docs/data_formats/mps/slam/mps_pointcloud)   | Compressed semi-dense 3D point cloud data for spatial analysis and mapping.                                                                                                       |
-| `trj_gt_ns_wxyz.txt`        | Ground-truth trajectory with timestamps in nanoseconds. Contains position (`tx`, `ty`, `tz`) and orientation quaternions (`qw`, `qx`, `qy`, `qz`).                                 |
-| `trj_gt_ns_xyzw.txt`        | Same as `trj_gt_ns_wxyz.txt`, but quaternion components are reordered as (`qx`, `qy`, `qz`, `qw`).                                                                                |
-| `trj_gt_sec_wxyz.txt`       | Ground-truth trajectory with timestamps in seconds. Contains position (`tx`, `ty`, `tz`) and orientation quaternions (`qw`, `qx`, `qy`, `qz`).                                     |
-| `trj_gt_sec_xyzw.txt`       | Same as `trj_gt_sec_wxyz.txt`, but quaternion components are reordered as (`qx`, `qy`, `qz`, `qw`).                                                                                |
+| trj_gt_ns_wxyz.txt        | Ground-truth trajectory with timestamps in nanoseconds. Contains position (`tx`, `ty`, `tz`) and orientation quaternions (`qw`, `qx`, `qy`, `qz`).                                 |
+| trj_gt_ns_xyzw.txt        | Same as `trj_gt_ns_wxyz.txt`, but quaternion components are reordered as (`qx`, `qy`, `qz`, `qw`).                                                                                |
+| trj_gt_sec_wxyz.txt       | Ground-truth trajectory with timestamps in seconds. Contains position (`tx`, `ty`, `tz`) and orientation quaternions (`qw`, `qx`, `qy`, `qz`).                                     |
+| trj_gt_sec_xyzw.txt       | Same as `trj_gt_sec_wxyz.txt`, but quaternion components are reordered as (`qx`, `qy`, `qz`, `qw`).                                                                                |
 
 ---
 
