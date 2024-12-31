@@ -12,7 +12,7 @@ Every sensor on the Meta Aria glasses has its local coordinate system. The 6DoF 
 The calibration parameters for the cameras include intrinsic properties such as focal length and principal point, as well as extrinsic transformations relative to the device frame.
 
 ### Distortion model
-The cameras use the FisheyeRadTanThinPrism model with the following distortion parameters:
+The cameras use the [FisheyeRadTanThinPrism](https://facebookresearch.github.io/projectaria_tools/docs/tech_insights/camera_intrinsic_models#the-fisheyeradtanthinprism-fisheye624-model) model with the following distortion parameters:
 - **6 radial parameters**: `k0, k1, k2, k3, k4, k5`
 - **2 tangential parameters**: `p0, p1`
 - **4 thin-prism parameters**: `s0, s1, s2, s3`
@@ -73,4 +73,9 @@ The IMUs are calibrated to align their measurements with the device frame. This 
   - **Translation:** `[0.00545985, -0.104976, -0.090118]`  
   - **Quaternion (x, y, z, w):** `[-0.7819, -0.0722759, 0.066716, 0.615596]`  
 
+# Additional Resources
+
+- [Project Aria Glasses 2D Image Coordinate System Conventions](https://facebookresearch.github.io/projectaria_tools/docs/data_formats/coordinate_convention/2d_image_coordinate_system_convention)
+- [3D Coordinate Frame Conventions for Project Aria Glasses](https://facebookresearch.github.io/projectaria_tools/docs/data_formats/coordinate_convention/3d_coordinate_frame_convention)
+- [Camera Intrinsic Models for Project Aria devices](https://facebookresearch.github.io/projectaria_tools/docs/tech_insights/camera_intrinsic_models)
 
