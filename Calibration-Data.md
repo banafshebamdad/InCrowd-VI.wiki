@@ -73,9 +73,10 @@ The IMUs are calibrated to align their measurements with the device frame. This 
   - **Translation:** `[0.00545985, -0.104976, -0.090118]`  
   - **Quaternion (x, y, z, w):** `[-0.7819, -0.0722759, 0.066716, 0.615596]`  
 
-# Additional Resources
+## Additional Resources
 
 - [Project Aria Glasses 2D Image Coordinate System Conventions](https://facebookresearch.github.io/projectaria_tools/docs/data_formats/coordinate_convention/2d_image_coordinate_system_convention)
 - [3D Coordinate Frame Conventions for Project Aria Glasses](https://facebookresearch.github.io/projectaria_tools/docs/data_formats/coordinate_convention/3d_coordinate_frame_convention)
 - [Camera Intrinsic Models for Project Aria devices](https://facebookresearch.github.io/projectaria_tools/docs/tech_insights/camera_intrinsic_models)
+- [IMU Measurement Models in Project Aria Devices](https://facebookresearch.github.io/projectaria_tools/docs/tech_insights/sensor_measurement_model)
 
