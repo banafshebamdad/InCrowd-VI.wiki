@@ -57,4 +57,12 @@ Sequences marked with an asterisk (*) in the "Sequence Name" column include seve
 | **None**    | ETH_FT2                | Museum              | 40.97          | 00:56            | Challenging light, reflection       | [Link](link-to-sequence-file)    | [MP4](link-to-mp4-file)        |
 | **None**    | ETH_FTE                | Museum              | 59.00          | 01:35            | Challenging light, open area        | [Link](link-to-sequence-file)    | [MP4](link-to-mp4-file)        |
 | **None**    | ETH_lab2               | Laboratory          | 58.08          | 01:26            | Texture-poor, reflection            | [Link](link-to-sequence-file)    | [MP4](link-to-mp4-file)        |
-| **None**    | Habsburgstr_dark       | Public building     | 36.08          | 
+| **None**    | Habsburgstr_dark          | Public building  | 36.08          | 01:05            | Stairs, dimly lit            | [Link](link-to-sequence-file)    | [MP4](link-to-mp4-file)        |
+| **None**    | Habsburgstr_light         | Public building  | 87.99          | 02:46            | Stairs            | [Link](link-to-sequence-file)    | [MP4](link-to-mp4-file)        |
+| **None**    | IMS_lab                   | Laboratory       | 15.23          | 00:43            | Cluttered scene            | [Link](link-to-sequence-file)    | [MP4](link-to-mp4-file)        |
+| **None**    | IMS_TE21                  | Laboratory       | 42.43          | 01:23            | Cluttered scene, challenging light            | [Link](link-to-sequence-file)    | [MP4](link-to-mp4-file)        |
+| **None**    | IMS_LEA                   | Laboratory       | 19.35          | 00:43            | Cluttered scene            | [Link](link-to-sequence-file)    | [MP4](link-to-mp4-file)        |
+| **None**    | Kriegsstr                 | Public building  |  31.18         | 00:54            | Texture-poor            | [Link](link-to-sequence-file)    | [MP4](link-to-mp4-file)        |
+| **None**    | TH_loop                   | Office building  | 154.74         | 03:55            | Reflection            | [Link](link-to-sequence-file)    | [MP4](link-to-mp4-file)        |
+| **None**    | TS116                     | University building | 59.11       | 01:24            | Challenging light, reflection, glass wall            | [Link](link-to-sequence-file)    | [MP4](link-to-mp4-file)        |
+| **None**    | TS_stairs                 | University building | 27.67 | 00:52 | Stairs, challenging light, glass wall            | [Link](link-to-sequence-file)    | [MP4](link-to-mp4-file)        |
