@@ -6,6 +6,9 @@ Density categories are defined as:
 
 Sequences marked with an asterisk (*) in the "Sequence Name" column include severe occlusion caused by overcrowding.
 
+The number of frames is approximate and may slightly differ from the exact values.
+
+
 | **Sequence Name**       | **Venue**           | **# Frames**           | **Length (m)** | **Span (mm:ss)** | **Main Challenges**                | **MP4 Link**                    |
 |-------------------------|---------------------|---------------------|----------------|------------------|------------------------------------|---------------------------------|
 |  **Density: High** (84,616 frames)    |                     |                |                  |                                    |                                 |
