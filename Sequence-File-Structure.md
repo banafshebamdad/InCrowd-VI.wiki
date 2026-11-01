@@ -15,6 +15,8 @@ This page provides detailed descriptions of the files included in each sequence 
 | [semidense_points.csv.gz](https://facebookresearch.github.io/projectaria_tools/docs/data_formats/mps/slam/mps_pointcloud)   | Compressed semi-dense 3D point cloud data for spatial analysis and mapping.                                                                                                       |
 | trj_gt_ns_wxyz.txt        | Ground-truth trajectory with timestamps in nanoseconds. Contains position (`tx`, `ty`, `tz`) and orientation quaternions (`qw`, `qx`, `qy`, `qz`).                                 |
 | trj_gt_ns_xyzw.txt        | Same as `trj_gt_ns_wxyz.txt`, but quaternion components are reordered as (`qx`, `qy`, `qz`, `qw`).                                                                                |
+| `trj_gt_ms_wxyz.txt` | Ground-truth trajectory with timestamps in milliseconds. Contains position (`tx`, `ty`, `tz`) and orientation quaternions (`qw`, `qx`, `qy`, `qz`). |
+| `trj_gt_ms_xyzw.txt` | Same as `trj_gt_ms_wxyz.txt`, but quaternion components are reordered as (`qx`, `qy`, `qz`, `qw`). |
 | trj_gt_sec_wxyz.txt       | Ground-truth trajectory with timestamps in seconds. Contains position (`tx`, `ty`, `tz`) and orientation quaternions (`qw`, `qx`, `qy`, `qz`).                                     |
 | trj_gt_sec_xyzw.txt       | Same as `trj_gt_sec_wxyz.txt`, but quaternion components are reordered as (`qx`, `qy`, `qz`, `qw`).                                                                                |
 
