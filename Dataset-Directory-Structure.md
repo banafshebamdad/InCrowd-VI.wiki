@@ -15,6 +15,8 @@ InCrowd-VI/
     │
     ├── mps_<sequence>_vrs/
     │   ├── slam/
+    │   │   ├── closed_loop_trajectory.csv
+    │   │   ├── open_loop_trajectory.csv
     │   │   ├── online_calibration.jsonl
     │   │   ├── semidense_points.csv.gz
     │   │   ├── semidense_observations.csv.gz
