@@ -4,6 +4,9 @@ This page provides detailed descriptions of the files included in each sequence 
 
 ## Files and Descriptions
 
+The following table describes the original recordings and prepared sequence data. Raw recordings and videos are stored in each recording-location directory, while IMU measurements, ground-truth trajectories, and semidense point data are stored under `sequences/<sequence>/`.
+
+
 | **File Name**               | **Description**                                                                                                                                                                   |
 |-----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | sequence_name.vrs         | Raw data in `.vrs` format. [Tools](https://github.com/banafshebamdad/InCrowd-VI/tree/main/tools/dataset_generation) in the repository can be used to extract stereo and RGB images as needed.         |
