@@ -61,7 +61,7 @@ Files are organized by recording location. For navigation instructions, see [Dat
 | TS towards exam room               | University building | 1860 | 44.93          | 01:01            | Narrow corridor, texture-poor       |
 | UZH F Floor loop                | University building | 5698| 142.12         | 03:09            | Long trajectory, repetitive structure | 
 | UZH musium 1              | Museum     | 3358         | 69.30          | 01:51            | Challenging light                   |
-| ZH musium dinasors       | Museum    | 2301          | 44.62          | 01:16            | Challenging light                   |
+| UZH musium dinasors       | Museum    | 2301          | 44.62          | 01:16            | Challenging light                   |
 | UZH musium wooden staurs up             | Museum     | 1021         | 12.20          | 00:34            | Stairs                              |
 | Zurich airport short loop            | Airport      | 1384       | 36.92          | 00:46            | Open area                           |
 |  **Density: None** (37,647 frames)     |                     |                |                  |                                    |                                 |
