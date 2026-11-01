@@ -7,7 +7,7 @@ This page provides detailed descriptions of the files included in each sequence 
 | **File Name**               | **Description**                                                                                                                                                                   |
 |-----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | sequence_name.vrs         | Raw data in `.vrs` format. [Tools](https://github.com/banafshebamdad/InCrowd-VI/tree/main/tools/dataset_generation) in the repository can be used to extract stereo and RGB images as needed.         |
-| sequence_name.mp4         | A video file to visualize the recorded sequence.                                               |
+| `<sequence>_WOA.mp4` | Video for visualizing the recorded sequence. |
 | imu-left_ns.txt           | High-frequency IMU data from the left sensor with timestamps in nanoseconds. Contains angular velocity (`w_x`, `w_y`, `w_z`) and linear acceleration (`a_x`, `a_y`, `a_z`).         |
 | imu-left_sec.txt          | Same as `imu-left_ns.txt`, but timestamps are in seconds.                                                                                                                         |
 | imu-right_ns.txt          | High-frequency IMU data from the right sensor with timestamps in nanoseconds. Contains angular velocity (`w_x`, `w_y`, `w_z`) and linear acceleration (`a_x`, `a_y`, `a_z`).                                                                                                     |
