@@ -36,14 +36,12 @@ IMU files (`imu-left` and `imu-right`) include the following fields:
 ### Ground-Truth Trajectories
 Ground-truth trajectory files provide the device's position and orientation in the world frame. The files use one of the following formats:
 
-1. **`trj_gt_ns_wxyz.txt` and `trj_gt_sec_wxyz.txt`**  
+1. `trj_gt_ns_wxyz.txt`, `trj_gt_ms_wxyz.txt`, and `trj_gt_sec_wxyz.txt`
+2. `trj_gt_ns_xyzw.txt`, `trj_gt_ms_xyzw.txt`, and `trj_gt_sec_xyzw.txt`
 
-2. **`trj_gt_ns_xyzw.txt` and `trj_gt_sec_xyzw.txt`**  
-
-
-- `timestamp`: Time in seconds or nanoseconds, depending on the file.
+- `timestamp`: Time in nanoseconds, milliseconds, or seconds, depending on the file.
 - `tx`, `ty`, `tz`: Translation in the world frame (meters).
-- `qw`, `qx`, `qy`, `qz`: Quaternion representing orientation.
+- `qw`, `qx`, `qy`, `qz`: Quaternion representing orientation, ordered according to the filename.
 
 ---
 
