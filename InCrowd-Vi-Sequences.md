@@ -40,7 +40,7 @@ Files are organized by recording location. For navigation instructions, see [Dat
 | Zurich airport shopping loop *       | Shopping mall   | 4681    | 151.91         | 02:36            | Challenging light                  |
 |  **Density: Medium** (27,458 frames)     |                     |                |                  |                                    |                                 |
 | UZH musium wooden stairs *          | Museum | 1241             | 13.16          | 00:41            | Stairs                              | 
-| Migros]                | Shopping mall  | 3027     | 84.18          | 01:40            | Reflection, open area              |
+| Migros                | Shopping mall  | 3027     | 84.18          | 01:40            | Reflection, open area              |
 | TS exam supervision loop          | Exam location| 2835       | 28.81          | 01:34            | Glass wall, stationary people      | 
 | UZH musium under ground loop           | Museum    | 3682          | 66.99          | 02:02            | Challenging light                  | 
 | Zurich airpoit ramp checkin2         | Airport     | 6624        | 191.77         | 03:40            | Moving ramp, open area             | 
