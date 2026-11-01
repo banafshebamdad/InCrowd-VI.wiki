@@ -4,7 +4,7 @@ This page provides detailed descriptions of the files included in each sequence 
 
 ## Files and Descriptions
 
-The following table describes the original recordings and prepared sequence data. Raw recordings and videos are stored in each recording-location directory, while IMU measurements, ground-truth trajectories, and semidense point data are stored under `sequences/<sequence>/`.
+The following table describes the original recordings and prepared sequence data. Raw recordings and videos are stored in each recording-location directory, while IMU measurements and ground-truth trajectories are stored under `sequences/<sequence>/`.
 
 
 | **File Name**               | **Description**                                                                                                                                                                   |
