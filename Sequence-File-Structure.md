@@ -1,6 +1,6 @@
 # Dataset File Structure
 
-This page provides detailed descriptions of the files included in each sequence of the InCrowd-VI Dataset.
+This page describes the main file types and formats available in the InCrowd-VI dataset, including original recordings (.vrs), prepared sequence data, and Meta Machine Perception Services (MPS) outputs.
 
 ## Files and Descriptions
 
