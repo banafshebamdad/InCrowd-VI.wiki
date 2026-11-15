@@ -8,6 +8,8 @@ Sequences marked with an asterisk (*) in the "Sequence Name" column include seve
 
 **Total number of frames**: 187304.
 
+**Note:** The reported frame count refers to the sequence-level dataset summary. When processing the left and right SLAM camera images separately, the total number of camera-frame files may be approximately twice as large.
+
 ### Dataset and Video Downloads
 
 The original VRS recordings, available MP4 videos, and associated sequence data can be accessed through the [InCrowd-VI Google Drive folder](https://drive.google.com/drive/folders/1qOhn0VpU1Ch4vh1xp9a8ri-4xJrqaAoz).
